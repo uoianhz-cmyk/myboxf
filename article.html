@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Article - MyBoxF</title>
+  <meta name="description" content="Read AI guides, tutorials, and insights on MyBoxF." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta property="og:title" content="Article - MyBoxF" />
+  <meta property="og:description" content="Explore AI knowledge and insights." />
+  <meta property="og:type" content="article" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="module">
+    import { initTheme, setupHeader, setupModal, setFooterYear } from './scripts/common.js';
+    import './scripts/article.js';
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      setupHeader();
+      setupModal();
+      setFooterYear();
+    });
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo"><a href="/">MyBoxF</a></div>
+      <nav class="main-nav">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/categories.html" class="nav-link">Categories</a>
+        <a href="/tools.html" class="nav-link">Tools</a>
+        <a href="/articles.html" class="nav-link active">Articles</a>
+        <a href="/prompts.html" class="nav-link">Prompts</a>
+        <a href="/workflows.html" class="nav-link">Workflows</a>
+        <a href="/business.html" class="nav-link">For Business</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn-ghost" id="btn-theme-toggle">
+          <span class="theme-icon theme-icon-light">☀</span>
+          <span class="theme-icon theme-icon-dark">🌙</span>
+        </button>
+        <button class="btn-text" id="btn-language-toggle">中 / EN</button>
+        <button class="btn-text" id="btn-login">Log in</button>
+        <button class="btn-primary" id="btn-register">Sign up</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="site-main">
+    <div class="container">
+
+      <article class="article-detail">
+
+        <h1 id="article-title" class="article-title">Loading...</h1>
+
+        <p id="article-summary" class="article-summary"></p>
+
+        <p id="article-date" class="article-date"></p>
+
+        <div id="article-content" class="article-content">
+          <p>Loading content...</p>
+        </div>
+
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="/categories.html">Categories</a>
+          <a href="/tools.html">Tools</a>
+          <a href="/articles.html">Articles & Guides</a>
+          <a href="/prompts.html">Prompt Library</a>
+          <a href="/workflows.html">Workflows</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="/blog.html">Blog</a>
+          <a href="/guides.html">How-to Guides</a>
+          <a href="/faq.html">FAQ</a>
+          <a href="/changelog.html">Changelog</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="/about.html">About</a>
+          <a href="/contact.html">Contact</a>
+          <a href="/careers.html">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="/privacy.html">Privacy Policy</a>
+          <a href="/terms.html">Terms of Use</a>
+          <a href="/cookies.html">Cookie Policy</a>
+          <a href="/disclaimer.html">Disclaimer</a>
+          <a href="/affiliate.html">Affiliate Disclosure</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-meta">
+          <p>© <span id="footer-year"></span> MyBoxF. All rights reserved.</p>
+          <p class="footer-note">
+            MyBoxF may include affiliate links and advertisements. We aim to keep commercial decisions transparent and aligned with user value.
+          </p>
+        </div>
+        <div class="footer-actions">
+          <button class="btn-text" id="footer-language-toggle">中 / EN</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="global-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close-btn">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+</body>
+</html>

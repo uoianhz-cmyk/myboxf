@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Search - MyBoxF</title>
+  <meta name="description" content="Search AI tools, articles, categories, or use external search engines." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="module">
+    import { initTheme, setupHeader, setupModal, setFooterYear } from './scripts/common.js';
+    import './scripts/search.js';
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      setupHeader();
+      setupModal();
+      setFooterYear();
+    });
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo"><a href="/">MyBoxF</a></div>
+      <nav class="main-nav">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/categories.html" class="nav-link">Categories</a>
+        <a href="/tools.html" class="nav-link">Tools</a>
+        <a href="/articles.html" class="nav-link">Articles</a>
+        <a href="/prompts.html" class="nav-link">Prompts</a>
+        <a href="/workflows.html" class="nav-link">Workflows</a>
+        <a href="/business.html" class="nav-link">For Business</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn-ghost" id="btn-theme-toggle">☀ / 🌙</button>
+        <button class="btn-text" id="btn-language-toggle">中 / EN</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="site-main">
+    <div class="container">
+
+      <section class="section">
+        <div class="section-header">
+          <h2>Search</h2>
+          <p>Search MyBoxF or choose an external search engine.</p>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="search-bar">
+          <select id="search-provider">
+            <option value="internal" selected>MyBoxF (站内搜索)</option>
+            <option value="google">Google</option>
+            <option value="bing">Bing</option>
+            <option value="gemini">Gemini</option>
+            <option value="chatgpt">ChatGPT</option>
+            <option value="perplexity">Perplexity</option>
+            <option value="duckduckgo">DuckDuckGo</option>
+          </select>
+
+          <input id="search-input" type="text" placeholder="Search tools, articles, categories..." />
+
+          <button id="search-btn" class="btn-primary">Search</button>
+        </div>
+
+        <!-- Internal Search Results -->
+        <div id="search-results" class="search-results"></div>
+
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="footer-year"></span> MyBoxF. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="global-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close-btn">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+</body>
+</html>

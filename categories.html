@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI 分类导航 - MyBoxF</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="scripts/categories.js" defer></script>
+</head>
+<body>
+  <!-- 复用与首页一致的 Header / Footer / Modal 结构 -->
+  <!-- 可以直接 copy index.html 里的 header/footer/modal，只改 main -->
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <a href="/">MyBoxF</a>
+      </div>
+      <nav class="main-nav">
+        <a href="/" class="nav-link">首页</a>
+        <a href="/categories.html" class="nav-link active">分类</a>
+        <a href="/tools.html" class="nav-link">工具</a>
+        <a href="/articles.html" class="nav-link">文章</a>
+        <a href="/prompts.html" class="nav-link nav-link-muted">提示词库</a>
+        <a href="/workflows.html" class="nav-link nav-link-muted">工作流</a>
+        <a href="/business.html" class="nav-link nav-link-muted">企业服务</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn-ghost" id="btn-theme-toggle"><span class="theme-icon theme-icon-light">☀</span><span class="theme-icon theme-icon-dark">🌙</span></button>
+        <button class="btn-text" id="btn-language-toggle">中 / EN</button>
+        <button class="btn-text" id="btn-login">登录</button>
+        <button class="btn-primary" id="btn-register">注册</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="container">
+      <section class="section">
+        <div class="section-header">
+          <h2>AI 分类导航</h2>
+          <p>浏览所有已收录的分类，按功能与场景找到适合你的 AI 工具。</p>
+        </div>
+        <div class="card-grid card-grid-3" id="categories-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <!-- 直接复制 index.html 的 footer -->
+    <div class="container footer-inner">
+      <!-- ... 同上略 ... -->
+      <div class="footer-columns">
+        <!-- 同首页 footer 列 -->
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-meta">
+          <p>© <span id="footer-year"></span> MyBoxF. All rights reserved.</p>
+          <p class="footer-note">
+            MyBoxF 可能包含联盟链接与广告，我们会在不影响用户体验的前提下进行适度商业化运营。
+          </p>
+        </div>
+        <div class="footer-actions">
+          <button class="btn-text" id="footer-language-toggle">中 / EN</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="global-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close-btn">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+</body>
+</html>

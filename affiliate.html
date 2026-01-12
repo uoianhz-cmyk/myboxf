@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Affiliate Disclosure - MyBoxF</title>
+  <meta name="description" content="MyBoxF Affiliate Disclosure explains how affiliate links work and how we maintain transparency and independence in our recommendations." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta property="og:title" content="Affiliate Disclosure - MyBoxF" />
+  <meta property="og:description" content="Learn how MyBoxF uses affiliate links while maintaining transparency and unbiased recommendations." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://myboxf.com/affiliate.html" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="module">
+    import { initTheme, setupHeader, setupModal, setFooterYear } from './scripts/common.js';
+    document.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      setupHeader();
+      setupModal();
+      setFooterYear();
+    });
+  </script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <a href="/">MyBoxF</a>
+      </div>
+      <nav class="main-nav">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/categories.html" class="nav-link">Categories</a>
+        <a href="/tools.html" class="nav-link">Tools</a>
+        <a href="/articles.html" class="nav-link">Articles</a>
+        <a href="/prompts.html" class="nav-link nav-link-muted">Prompts</a>
+        <a href="/workflows.html" class="nav-link nav-link-muted">Workflows</a>
+        <a href="/business.html" class="nav-link nav-link-muted">For Business</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn-ghost" id="btn-theme-toggle" aria-label="Toggle theme">
+          <span class="theme-icon theme-icon-light">☀</span>
+          <span class="theme-icon theme-icon-dark">🌙</span>
+        </button>
+        <button class="btn-text" id="btn-language-toggle">中 / EN</button>
+        <button class="btn-text" id="btn-login">Log in</button>
+        <button class="btn-primary" id="btn-register">Sign up</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="site-main">
+    <div class="container">
+      <section class="section">
+        <div class="section-header">
+          <h2>Affiliate Disclosure</h2>
+          <p>
+            This Affiliate Disclosure explains how MyBoxF uses affiliate links and how we maintain
+            transparency, independence, and user trust in our recommendations.
+          </p>
+        </div>
+
+        <article class="card">
+
+          <h3>1. What are affiliate links?</h3>
+          <p>
+            Some links on MyBoxF may be affiliate links. This means that if you click a link and
+            make a purchase or sign up for a service, we may earn a small commission at no additional
+            cost to you.
+          </p>
+
+          <h3>2. How affiliate partnerships work</h3>
+          <p>
+            Affiliate programs allow companies to reward websites that refer new users. When you
+            click an affiliate link on MyBoxF:
+          </p>
+          <ul>
+            <li>You are redirected to a third‑party website</li>
+            <li>A tracking cookie may be used to confirm the referral</li>
+            <li>We may receive a commission if you complete a qualifying action</li>
+          </ul>
+          <p>
+            These commissions help support the operation and development of MyBoxF.
+          </p>
+
+          <h3>3. No extra cost to you</h3>
+          <p>
+            Using an affiliate link does <strong>not</strong> increase the price you pay.  
+            In many cases, affiliate partnerships may even provide users with discounts or special offers.
+          </p>
+
+          <h3>4. Our commitment to independence</h3>
+          <p>We take integrity seriously. Therefore:</p>
+          <ul>
+            <li>We do <strong>not</strong> recommend tools solely for commercial benefit</li>
+            <li>We evaluate tools based on quality, usability, and long‑term value</li>
+            <li>We clearly disclose affiliate relationships whenever relevant</li>
+            <li>We avoid partnerships with low‑quality or misleading services</li>
+          </ul>
+
+          <h3>5. Transparency matters</h3>
+          <p>
+            We believe transparency is essential for building trust.  
+            If a link is affiliated, we aim to disclose it in a clear and non‑intrusive way.
+          </p>
+
+          <h3>6. Third‑party responsibility</h3>
+          <p>
+            MyBoxF is not responsible for the content, policies, or performance of third‑party
+            websites or services. Users should review the terms and privacy policies of any
+            external service they choose to use.
+          </p>
+
+          <h3>7. Updates to this disclosure</h3>
+          <p>
+            We may update this Affiliate Disclosure periodically. The latest version will always
+            be available on this page.
+          </p>
+
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="/categories.html">Categories</a>
+          <a href="/tools.html">Tools</a>
+          <a href="/articles.html">Articles & Guides</a>
+          <a href="/prompts.html">Prompt Library</a>
+          <a href="/workflows.html">Workflows</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="/blog.html">Blog</a>
+          <a href="/guides.html">How-to Guides</a>
+          <a href="/faq.html">FAQ</a>
+          <a href="/changelog.html">Changelog</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="/about.html">About</a>
+          <a href="/contact.html">Contact</a>
+          <a href="/careers.html">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="/privacy.html">Privacy Policy</a>
+          <a href="/terms.html">Terms of Use</a>
+          <a href="/cookies.html">Cookie Policy</a>
+          <a href="/disclaimer.html">Disclaimer</a>
+          <a href="/affiliate.html">Affiliate Disclosure</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-meta">
+          <p>© <span id="footer-year"></span> MyBoxF. All rights reserved.</p>
+          <p class="footer-note">
+            MyBoxF may include affiliate links and advertisements. We aim to keep commercial decisions
+            transparent and aligned with user value.
+          </p>
+        </div>
+        <div class="footer-actions">
+          <button class="btn-text" id="footer-language-toggle">中 / EN</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="global-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close-btn" aria-label="Close">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+</body>
+</html>

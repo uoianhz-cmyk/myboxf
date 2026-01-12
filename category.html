@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>分类详情 - MyBoxF</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="scripts/category.js" defer></script>
+</head>
+<body>
+  <!-- Header 同上略 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo"><a href="/">MyBoxF</a></div>
+      <nav class="main-nav">
+        <a href="/" class="nav-link">首页</a>
+        <a href="/categories.html" class="nav-link active">分类</a>
+        <a href="/tools.html" class="nav-link">工具</a>
+        <a href="/articles.html" class="nav-link">文章</a>
+        <a href="/prompts.html" class="nav-link nav-link-muted">提示词库</a>
+        <a href="/workflows.html" class="nav-link nav-link-muted">工作流</a>
+        <a href="/business.html" class="nav-link nav-link-muted">企业服务</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn-ghost" id="btn-theme-toggle"><span class="theme-icon theme-icon-light">☀</span><span class="theme-icon theme-icon-dark">🌙</span></button>
+        <button class="btn-text" id="btn-language-toggle">中 / EN</button>
+        <button class="btn-text" id="btn-login">登录</button>
+        <button class="btn-primary" id="btn-register">注册</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="container">
+      <section class="section">
+        <div class="section-header">
+          <h2 id="category-title">分类</h2>
+          <p id="category-desc"></p>
+        </div>
+        <div class="card-grid card-grid-3" id="category-tools"></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer & Modal 同上略 -->
+  <footer class="site-footer">…同首页结构…</footer>
+  <div id="global-modal" class="modal hidden">…</div>
+</body>
+</html>

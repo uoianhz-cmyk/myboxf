@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MyBoxF – AI Tools, Workflows & Knowledge Hub</title>
+  <meta name="description" content="Discover AI tools, workflows, prompts, and guides to boost your productivity and creativity." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta property="og:title" content="MyBoxF – AI Tools, Workflows & Knowledge Hub" />
+  <meta property="og:description" content="Explore curated AI tools, workflows, prompts, and articles." />
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="module">
+    import { initTheme, setupHeader, setupModal, setFooterYear } from './scripts/common.js';
+    import './scripts/index.js';
+    import './scripts/search.js';
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      setupHeader();
+      setupModal();
+      setFooterYear();
+    });
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo"><a href="/">MyBoxF</a></div>
+      <nav class="main-nav">
+        <a href="/" class="nav-link active">Home</a>
+        <a href="/categories.html" class="nav-link">Categories</a>
+        <a href="/tools.html" class="nav-link">Tools</a>
+        <a href="/articles.html" class="nav-link">Articles</a>
+        <a href="/prompts.html" class="nav-link">Prompts</a>
+        <a href="/workflows.html" class="nav-link">Workflows</a>
+        <a href="/business.html" class="nav-link">For Business</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn-ghost" id="btn-theme-toggle">☀ / 🌙</button>
+        <button class="btn-text" id="btn-language-toggle">中 / EN</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="site-main">
+    <div class="container">
+
+      <!-- Hero Section (AI 分诊台) -->
+      <section class="hero">
+        <div class="hero-inner">
+
+          <h1 class="hero-title">Your AI Navigation Hub</h1>
+          <p class="hero-subtitle">
+            One place to search, compare, and explore AI tools, workflows, prompts, and knowledge.
+          </p>
+
+          <!-- Search Bar (Multi‑Search Source) -->
+          <div class="hero-search">
+            <div class="search-bar">
+              <select id="search-provider">
+                <option value="internal" selected>MyBoxF（站内搜索）</option>
+                <option value="google">Google</option>
+                <option value="bing">Bing</option>
+                <option value="gemini">Gemini</option>
+                <option value="chatgpt">ChatGPT</option>
+                <option value="perplexity">Perplexity</option>
+                <option value="duckduckgo">DuckDuckGo</option>
+              </select>
+
+              <input id="search-input" type="text" placeholder="Search tools, articles, workflows, prompts..." />
+
+              <button id="search-btn" class="btn-primary">Search</button>
+            </div>
+
+            <!-- Internal Search Results -->
+            <div id="search-results" class="search-results"></div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="hero-quick-links">
+            <button class="hero-link" onclick="window.location.href='/tools.html'">Browse Tools</button>
+            <button class="hero-link" onclick="window.location.href='/categories.html'">Explore Categories</button>
+            <button class="hero-link" onclick="window.location.href='/articles.html'">Read Articles</button>
+            <button class="hero-link" onclick="window.location.href='/prompts.html'">Prompt Library</button>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Recommended Tools -->
+      <section class="section">
+        <div class="section-header">
+          <h2>Recommended Tools</h2>
+          <p>Handpicked tools to help you get started quickly.</p>
+        </div>
+        <div id="featured-tools" class="card-grid card-grid-3">
+          <p>Loading...</p>
+        </div>
+      </section>
+
+      <!-- Popular Categories -->
+      <section class="section">
+        <div class="section-header">
+          <h2>Main AI Capabilities</h2>
+          <p>Explore the five core AI capability categories.</p>
+        </div>
+        <div id="homepage-main-categories" class="card-grid card-grid-3">
+          <p>Loading...</p>
+        </div>
+      </section>
+
+      <!-- Latest Articles -->
+      <section class="section">
+        <div class="section-header">
+          <h2>Latest Articles</h2>
+          <p>Guides, insights, and practical knowledge.</p>
+        </div>
+        <div id="latest-articles" class="card-grid card-grid-3">
+          <p>Loading...</p>
+        </div>
+      </section>
+
+      <!-- Topics -->
+      <section class="section">
+        <div class="section-header">
+          <h2>Featured Topics</h2>
+          <p>Curated learning paths for different user groups.</p>
+        </div>
+        <div id="homepage-topics" class="card-grid card-grid-3">
+          <p>Loading...</p>
+        </div>
+      </section>
+
+      <!-- Future Features -->
+      <section class="section">
+        <div class="section-header">
+          <h2>Future Features</h2>
+          <p>Upcoming capabilities planned for MyBoxF.</p>
+        </div>
+        <div id="future-features" class="card-grid card-grid-3">
+          <p>Loading...</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="footer-year"></span> MyBoxF. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="global-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close-btn">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+</body>
+</html>

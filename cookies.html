@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cookie Policy - MyBoxF</title>
+  <meta name="description" content="MyBoxF Cookie Policy explains how we use cookies and similar technologies to improve user experience and analyze website performance." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta property="og:title" content="Cookie Policy - MyBoxF" />
+  <meta property="og:description" content="Learn how MyBoxF uses cookies, analytics, and browser storage to enhance your experience." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://myboxf.com/cookies.html" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="module">
+    import { initTheme, setupHeader, setupModal, setFooterYear } from './scripts/common.js';
+    document.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      setupHeader();
+      setupModal();
+      setFooterYear();
+    });
+  </script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <a href="/">MyBoxF</a>
+      </div>
+      <nav class="main-nav">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/categories.html" class="nav-link">Categories</a>
+        <a href="/tools.html" class="nav-link">Tools</a>
+        <a href="/articles.html" class="nav-link">Articles</a>
+        <a href="/prompts.html" class="nav-link nav-link-muted">Prompts</a>
+        <a href="/workflows.html" class="nav-link nav-link-muted">Workflows</a>
+        <a href="/business.html" class="nav-link nav-link-muted">For Business</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn-ghost" id="btn-theme-toggle" aria-label="Toggle theme">
+          <span class="theme-icon theme-icon-light">☀</span>
+          <span class="theme-icon theme-icon-dark">🌙</span>
+        </button>
+        <button class="btn-text" id="btn-language-toggle">中 / EN</button>
+        <button class="btn-text" id="btn-login">Log in</button>
+        <button class="btn-primary" id="btn-register">Sign up</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="site-main">
+    <div class="container">
+      <section class="section">
+        <div class="section-header">
+          <h2>Cookie Policy</h2>
+          <p>
+            This Cookie Policy explains how MyBoxF uses cookies and similar technologies to enhance
+            your browsing experience, analyze website performance, and support essential functionality.
+          </p>
+        </div>
+
+        <article class="card">
+
+          <h3>1. What are cookies?</h3>
+          <p>
+            Cookies are small text files stored on your device when you visit a website. They help
+            websites remember your preferences, improve performance, and provide a more personalized experience.
+          </p>
+
+          <h3>2. How we use cookies</h3>
+          <p>MyBoxF uses cookies for the following purposes:</p>
+          <ul>
+            <li>
+              <strong>Essential cookies:</strong>
+              Required for core functionality such as language settings, theme mode (light/dark),
+              and basic navigation.
+            </li>
+            <li>
+              <strong>Analytics cookies:</strong>
+              Used to collect anonymous usage data to help us understand how visitors interact with the site.
+            </li>
+            <li>
+              <strong>Affiliate cookies:</strong>
+              Used to track referrals when users visit partner websites through affiliate links.
+              These cookies do not store personal information.
+            </li>
+          </ul>
+
+          <h3>3. Cookies we do NOT use</h3>
+          <ul>
+            <li>No cross‑site tracking cookies</li>
+            <li>No advertising retargeting cookies</li>
+            <li>No cookies storing sensitive personal information</li>
+          </ul>
+
+          <h3>4. Local storage</h3>
+          <p>
+            In addition to cookies, MyBoxF uses browser local storage to save:
+          </p>
+          <ul>
+            <li>Language preference</li>
+            <li>Theme mode (light/dark)</li>
+            <li>Basic UI settings</li>
+          </ul>
+          <p>
+            Local storage data remains on your device and is not transmitted to our servers.
+          </p>
+
+          <h3>5. Managing cookies</h3>
+          <p>You can manage or disable cookies through your browser settings:</p>
+          <ul>
+            <li>Block all cookies</li>
+            <li>Clear existing cookies</li>
+            <li>Block third‑party cookies</li>
+          </ul>
+          <p>
+            Please note that disabling cookies may affect certain features or reduce the quality
+            of your browsing experience.
+          </p>
+
+          <h3>6. Updates to this policy</h3>
+          <p>
+            We may update this Cookie Policy from time to time. The latest version will always be
+            available on this page.
+          </p>
+
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="/categories.html">Categories</a>
+          <a href="/tools.html">Tools</a>
+          <a href="/articles.html">Articles & Guides</a>
+          <a href="/prompts.html">Prompt Library</a>
+          <a href="/workflows.html">Workflows</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="/blog.html">Blog</a>
+          <a href="/guides.html">How-to Guides</a>
+          <a href="/faq.html">FAQ</a>
+          <a href="/changelog.html">Changelog</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="/about.html">About</a>
+          <a href="/contact.html">Contact</a>
+          <a href="/careers.html">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="/privacy.html">Privacy Policy</a>
+          <a href="/terms.html">Terms of Use</a>
+          <a href="/cookies.html">Cookie Policy</a>
+          <a href="/disclaimer.html">Disclaimer</a>
+          <a href="/affiliate.html">Affiliate Disclosure</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-meta">
+          <p>© <span id="footer-year"></span> MyBoxF. All rights reserved.</p>
+          <p class="footer-note">
+            MyBoxF may include affiliate links and advertisements. We aim to keep commercial decisions
+            transparent and aligned with user value.
+          </p>
+        </div>
+        <div class="footer-actions">
+          <button class="btn-text" id="footer-language-toggle">中 / EN</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="global-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close-btn" aria-label="Close">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+</body>
+</html>

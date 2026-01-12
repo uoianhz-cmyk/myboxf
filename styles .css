@@ -1,0 +1,762 @@
+/* =========================================================
+   Root Variables (Dark + Light Themes)
+========================================================= */
+
+:root {
+  --color-bg: #0b1020;
+  --color-bg-elevated: #13182a;
+  --color-bg-soft: #181e33;
+  --color-border: #262b40;
+  --color-text: #f9fafb;
+  --color-text-muted: #9ca3af;
+  --color-accent: #3b82f6;
+  --color-accent-soft: rgba(59, 130, 246, 0.12);
+  --color-accent-strong: #2563eb;
+
+  --shadow-soft: 0 18px 40px rgba(0, 0, 0, 0.35);
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Inter", "Noto Sans SC",
+    "Segoe UI", sans-serif;
+}
+
+/* Light Theme */
+:root.theme-light {
+  --color-bg: #f3f4f6;
+  --color-bg-elevated: #ffffff;
+  --color-bg-soft: #e5e7eb;
+  --color-border: #d1d5db;
+  --color-text: #111827;
+  --color-text-muted: #6b7280;
+  --shadow-soft: 0 10px 30px rgba(15, 23, 42, 0.12);
+}
+
+/* Default Dark Theme */
+:root.theme-dark {
+  /* same as default */
+}
+
+/* =========================================================
+   Global Reset
+========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* =========================================================
+   Header
+========================================================= */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  backdrop-filter: blur(16px);
+  background: linear-gradient(
+    to bottom,
+    rgba(11, 16, 32, 0.96),
+    rgba(11, 16, 32, 0.88)
+  );
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+.logo a {
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 0.06em;
+}
+
+.main-nav {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.nav-link {
+  font-size: 14px;
+  padding: 6px 8px;
+  border-radius: 999px;
+  color: var(--color-text-muted);
+}
+
+.nav-link.active {
+  color: var(--color-text);
+  background-color: var(--color-bg-soft);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* =========================================================
+   Buttons
+========================================================= */
+
+.btn-primary {
+  border-radius: 999px;
+  border: none;
+  padding: 8px 16px;
+  background: linear-gradient(135deg, var(--color-accent), var(--color-accent-strong));
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.4);
+}
+
+.btn-primary:hover {
+  opacity: 0.96;
+}
+
+.btn-text {
+  border: none;
+  background: none;
+  color: var(--color-text-muted);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-text:hover {
+  color: var(--color-text);
+}
+
+.btn-outline {
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  padding: 8px 16px;
+  background: transparent;
+  color: var(--color-text);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-outline:hover {
+  border-color: var(--color-accent);
+}
+
+.btn-ghost {
+  border-radius: 999px;
+  border: 1px solid transparent;
+  padding: 6px 10px;
+  background: rgba(15, 23, 42, 0.7);
+  color: var(--color-text-muted);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* =========================================================
+   Theme Toggle
+========================================================= */
+
+#btn-theme-toggle {
+  width: 32px;
+  height: 32px;
+  position: relative;
+}
+
+.theme-icon {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.theme-icon-light {
+  opacity: 0;
+}
+
+.theme-icon-dark {
+  opacity: 1;
+}
+
+:root.theme-light .theme-icon-light {
+  opacity: 1;
+}
+
+:root.theme-light .theme-icon-dark {
+  opacity: 0;
+}
+
+/* =========================================================
+   Main Layout
+========================================================= */
+
+.site-main {
+  flex: 1;
+  padding: 32px 0 48px;
+}
+
+.section {
+  margin-bottom: 40px;
+}
+/* =========================================================
+   ★ Unified Search Bar (High‑End Minimalist)
+========================================================= */
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 780px;
+  margin: 24px auto 0;
+}
+
+.search-bar select,
+.search-bar input,
+.search-bar button {
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-elevated);
+  color: var(--color-text);
+  font-size: 15px;
+  padding: 0 14px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+/* Dropdown */
+.search-bar select {
+  min-width: 160px;
+  cursor: pointer;
+}
+
+/* Input */
+.search-bar input {
+  flex: 1;
+  border: 1px solid var(--color-border);
+}
+
+.search-bar input:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+}
+
+/* Button */
+.search-bar button {
+  background: var(--color-accent);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  padding: 0 20px;
+  font-weight: 600;
+}
+
+.search-bar button:hover {
+  background: var(--color-accent-strong);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .search-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .search-bar select,
+  .search-bar input,
+  .search-bar button {
+    width: 100%;
+  }
+}
+
+/* =========================================================
+   Search Results
+========================================================= */
+
+.search-results {
+  margin-top: 32px;
+}
+
+.search-section {
+  margin-bottom: 32px;
+}
+
+.search-section h3 {
+  margin-bottom: 12px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.search-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.search-item {
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-elevated);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.search-item:hover {
+  background: var(--color-bg-soft);
+  border-color: var(--color-accent);
+}
+
+.search-item strong {
+  font-size: 16px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.search-item p {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+.search-date {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  margin-top: 6px;
+  display: block;
+}
+
+/* =========================================================
+   Cards (Tools / Articles / Categories)
+========================================================= */
+
+.card-grid {
+  display: grid;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.card-grid-5 {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.card-grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.card-grid-2 {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.card {
+  background: var(--color-bg-elevated);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  padding: 14px 14px 16px;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  border-color: var(--color-accent);
+  background: var(--color-bg-soft);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.card-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  background: var(--color-accent-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.card-title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.card-subtitle {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.card-body {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.card-tag {
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background-color: var(--color-bg-soft);
+  color: var(--color-text-muted);
+}
+
+.card-footer {
+  margin-top: 10px;
+}
+
+/* =========================================================
+   Trust Section
+========================================================= */
+
+.trust-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  margin-top: 18px;
+}
+
+.trust-item {
+  background: var(--color-bg-elevated);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  padding: 12px 14px;
+}
+
+.trust-item h3 {
+  margin: 0 0 6px;
+  font-size: 14px;
+}
+
+.trust-item p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+/* =========================================================
+   Section Headers
+========================================================= */
+
+.section-header h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+.section-header p {
+  margin: 0;
+  color: var(--color-text-muted);
+  max-width: 620px;
+  font-size: 14px;
+}
+/* =========================================================
+   Footer
+========================================================= */
+
+.site-footer {
+  border-top: 1px solid var(--color-border);
+  background: #020617;
+  padding: 24px 0 20px;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer-columns {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+
+.footer-col h4 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.footer-col a {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 4px;
+  color: var(--color-text-muted);
+}
+
+.footer-col a:hover {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid rgba(148, 163, 184, 0.25);
+  padding-top: 10px;
+  margin-top: 4px;
+  font-size: 12px;
+}
+
+.footer-note {
+  color: var(--color-text-muted);
+  margin: 4px 0 0;
+}
+
+.footer-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* =========================================================
+   Modal
+========================================================= */
+
+.modal.hidden {
+  display: none;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+}
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(12px);
+}
+
+.modal-content {
+  position: relative;
+  max-width: 420px;
+  margin: 120px auto 0;
+  background: var(--color-bg-elevated);
+  border-radius: var(--radius-lg);
+  padding: 16px 18px;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-soft);
+}
+
+.modal-close {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  border: none;
+  background: none;
+  color: var(--color-text-muted);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#modal-body {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+/* =========================================================
+   Responsive Layout
+========================================================= */
+
+@media (max-width: 768px) {
+  .header-inner {
+    gap: 8px;
+  }
+
+  .main-nav {
+    display: none;
+  }
+
+  .hero-content h1 {
+    font-size: 24px;
+  }
+
+  .search-shell {
+    padding: 12px;
+  }
+
+  .card {
+    padding: 12px;
+  }
+
+  .site-main {
+    padding-top: 20px;
+  }
+
+  .footer-columns {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
+
+/* =========================================================
+   Utility Classes
+========================================================= */
+
+.hidden {
+  display: none !important;
+}
+
+.text-muted {
+  color: var(--color-text-muted);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mt-16 {
+  margin-top: 16px;
+}
+
+.mt-24 {
+  margin-top: 24px;
+}
+
+.mt-32 {
+  margin-top: 32px;
+}
+
+.mb-16 {
+  margin-bottom: 16px;
+}
+
+.mb-24 {
+  margin-bottom: 24px;
+}
+
+.mb-32 {
+  margin-bottom: 32px;
+}
+/* =========================================================
+   Homepage Hero (AI 分诊台)
+   起始位置
+========================================================= */
+
+.hero {
+  padding: 60px 0 40px;
+  text-align: center;
+}
+
+.hero-inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  letter-spacing: 0.02em;
+}
+
+.hero-subtitle {
+  font-size: 16px;
+  color: var(--color-text-muted);
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+.hero-search {
+  margin-top: 20px;
+}
+
+.hero-quick-links {
+  margin-top: 28px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hero-link {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-elevated);
+  color: var(--color-text);
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.hero-link:hover {
+  border-color: var(--color-accent);
+  background: var(--color-bg-soft);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 28px;
+  }
+  .hero-subtitle {
+    font-size: 14px;
+  }
+}
+
+/* =========================================================
+   Homepage Hero (AI 分诊台)
+   结束位置
+========================================================= */
